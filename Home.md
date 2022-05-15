@@ -19,7 +19,7 @@
      
            interface_name.disable_enable_interface(timer1, timer2)
 
-## Week 2 :
+## Week 3:
 * After discussion with course instructor finalized the design of user facing API 
 * Made the changes in code as per suggestions of NeST developers
 * The user facing API was finalized as below: 
