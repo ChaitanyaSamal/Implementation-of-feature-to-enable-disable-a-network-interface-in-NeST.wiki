@@ -19,7 +19,7 @@
      
            interface_name.disable_enable_interface(timer1, timer2)
 
-## Week 3:
+## Week 3 :
 * After discussion with course instructor finalized the design of user facing API 
 * Made the changes in code as per suggestions of NeST developers
 * The user facing API was finalized as below: 
@@ -28,7 +28,14 @@
 
            interface_name.enable(timer1, timer2)  // dynamically enable network interface from timer1 to timer2
 
-* Opened up merge request in gitlab #MR254
-* Started working on toggle API to toggle the network interface after given period of time.
- 
-    
+* Opened up merge request in gitlab #MR254 
+  
+
+## Week 4 :
+* New task is assigned by course instructor
+* Required to design new API to toggle the mode of network interface after given period of time
+* Discussed with course instructor about requirements
+* Worked on design and implementation of API
+* The user facing API was finalized as below: 
+     
+           toggle(self, timer1 , timer2, interval )    // dynamically toggle mode of network interface after every interval between timer1 to timer2
