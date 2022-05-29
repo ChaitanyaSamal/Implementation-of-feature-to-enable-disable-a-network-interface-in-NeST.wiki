@@ -39,3 +39,9 @@
 * The user facing API was finalized as below: 
      
            toggle(self, timer1 , timer2, interval )    // dynamically toggle mode of network interface after every interval between timer1 to timer2
+
+
+## Week 5 :
+* Resolved the threads in merge request
+* Resolved the conflicts in merge request
+* Added negative unit test cases
