@@ -45,3 +45,8 @@
 * Resolved the threads in merge request
 * Resolved the conflicts in merge request
 * Added negative unit test cases
+
+
+## Week 6 :
+* Merge request on gitlab is successfully merged
+* Successfully completed the project
